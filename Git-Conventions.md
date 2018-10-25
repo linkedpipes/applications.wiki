@@ -1,7 +1,7 @@
 <p align="center"><img width=30% src="https://pli.io/22gHl3.png"></p>
 <p align="center"><img width=25% src="https://media.giphy.com/media/8PpFGKr5vgNY1s8QiY/giphy.gif"></p>
 
-### Git Branching Conventions
+## Git Branching Conventions
 
 • __Never commit changes directly to `master` and `develop` branches.__
 
@@ -21,4 +21,32 @@
 
 • Ultimate goal is to have a pull request towards master created before every meeting with the supervisors, and this branch will be used to demonstrate updates during the meeting. Pull requests towards master need to be approved by Team Lead. In case if she is unable to do so, another peer can approve the pull request.
 
-
+## Git naming conventions
+
+### Commits messages 
+
+There are three main categories within LPApps projects defined as follows : 
+1. `[Backend]`, 
+2. `[Frontend]`, 
+3. `[Deployment]`.
+
+Each of those categories include following subcategories : 
+1. `[Refactoring]` - specifies changes done toward refactoring code, 
+2. `[Bug Fix]` - specifies changes for fixing certain bugs, 
+3. `[Feature]` - specifies changes that introduce new feature, 
+4. `[Other]` - specifies everything else that is not covered by first 3 subcategories. 
+
+Each of the subcategories can have an additional prefix `[Travis]`. In case you will want to trigger travis build for you specific commit include that prefix after a subcategory into your commit message to trigger a build. Otherwise, by default - Travis will be only called during pull requests on feature branches.
+
+• Each commit message should start by specifying the main category to which this commit is related followed by any  subcategory that includes more detailed explanation of the commit. 
+• Each category and subcategory should be wrapped into square bracket symbols. Consequent commit message should always start with an uppercase letter. If there is more than one sentence in a commit message, consequent sentences needs to be separated by `;` char and also start with an uppercase letter. 
+
+Maximum length of commit message summary is 72 chars. If the text is bigger than 72 chars, consider splitting and moving it into git commit message details. 
+
+#### Sample commit messages 
+```
+[Backend][Refactoring] Restructured unit tests; Improved code  
+[Frontend][Feature] Implemented new shiny button
+[Deployment][Other] Updated .travis.yml; Removed old Dockerfile
+[Frontend][Bug Fix][Travis] Fixed a Webpack bug; Minor updates
+```
