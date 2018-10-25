@@ -21,7 +21,9 @@
 
 • Ultimate goal is to have a pull request towards master created before every meeting with the supervisors, and this branch will be used to demonstrate updates during the meeting. Pull requests towards master need to be approved by Team Lead. In case if she is unable to do so, another peer can approve the pull request.
 
-## Git naming conventions
+---
+
+## Git naming conventions
 
 ### Commits messages 
 
