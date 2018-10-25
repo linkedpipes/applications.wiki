@@ -36,12 +36,13 @@ Each of those categories include following subcategories :
 3. `[Feature]` - specifies changes that introduce new feature, 
 4. `[Other]` - specifies everything else that is not covered by first 3 subcategories. 
 
-Each of the subcategories can have an additional prefix `[Travis]`. In case you will want to trigger travis build for you specific commit include that prefix after a subcategory into your commit message to trigger a build. Otherwise, by default - Travis will be only called during pull requests on feature branches.
+• Each of the subcategories can have an additional prefix `[Travis]`. In case you will want to trigger travis build for your specific commit include that prefix after a subcategory into your commit message to trigger a build. Otherwise, by default - Travis will be only called during pull requests on feature branches.
 
 • Each commit message should start by specifying the main category to which this commit is related followed by any  subcategory that includes more detailed explanation of the commit. 
+
 • Each category and subcategory should be wrapped into square bracket symbols. Consequent commit message should always start with an uppercase letter. If there is more than one sentence in a commit message, consequent sentences needs to be separated by `;` char and also start with an uppercase letter. 
 
-Maximum length of commit message summary is 72 chars. If the text is bigger than 72 chars, consider splitting and moving it into git commit message details. 
+• Maximum length of commit message summary is __72__ chars. If the text is bigger than 72 chars, consider splitting and moving it into git commit message details. 
 
 #### Sample commit messages 
 ```
