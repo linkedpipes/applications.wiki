@@ -1,0 +1,21 @@
+### Git Branching Conventions
+
+• __Never commit changes directly to `master` and `develop` branches.__
+
+#### How to make commits ?
+
+1. To make any code changes, branch out from the `develop` branch and give the branch an appropriate name based on the feature change. 
+
+2. After development on this branch is complete, create a pull request from that branch back into ‘develop’. Once at least one peer has reviewed and accepted the pull request, merge it. 
+
+3. After merging, delete the feature branch if no longer needed, or ask Team Lead to delete it.
+
+#### Working with other team members within a branch 
+
+• In the case of a feature change that requires code changes from more than one team member, team members can collaborate on the same feature branch, either by making commits on the same feature branch directly, or by individually branching out of the feature branch and then merging back to it once the individual part is done. Team members should communicate and coordinate with each other in case of this type of change.
+
+• Do not create pull requests targeting the master branch, unless from the develop branch and only upon confirmation from Team Lead. The master branch needs to remain stable and these pull requests should be kept to a minimum and only done if tests on develop did not raise any issues. 
+
+• Ultimate goal is to have a pull request towards master created before every meeting with the supervisors, and this branch will be used to demonstrate updates during the meeting. Pull requests towards master need to be approved by Team Lead. In case if she is unable to do so, another peer can approve the pull request.
+
+
