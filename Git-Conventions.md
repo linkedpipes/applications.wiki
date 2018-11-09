@@ -48,7 +48,7 @@ Each of those categories include following subcategories :
 
 #### Sample commit messages 
 ```
-[Backend][Refactoring] Restructured unit tests; Improved code  
+[Backend][Refactor] Restructured unit tests; Improved code  
 [Frontend][Feature] Implemented new shiny button
 [Deployment][Other] Updated .travis.yml; Removed old Dockerfile
 [Frontend][Bug Fix][Travis] Fixed a Webpack bug; Minor updates
