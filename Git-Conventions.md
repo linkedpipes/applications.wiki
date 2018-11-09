@@ -33,7 +33,7 @@ There are three main categories within LPApps projects defined as follows :
 3. `[Deployment]`.
 
 Each of those categories include following subcategories : 
-1. `[Refactoring]` - specifies changes done toward refactoring code, 
+1. `[Refactor]` - specifies changes done toward refactoring code, 
 2. `[Bug Fix]` - specifies changes for fixing certain bugs, 
 3. `[Feature]` - specifies changes that introduce new feature, 
 4. `[Other]` - specifies everything else that is not covered by first 3 subcategories. 
