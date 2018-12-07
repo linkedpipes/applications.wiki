@@ -27,10 +27,11 @@
 
 ### Commits messages 
 
-There are three main categories within LPApps projects defined as follows : 
+There are 4 main categories within LPApps projects defined as follows : 
 1. `[Backend]`, 
 2. `[Frontend]`, 
-3. `[Deployment]`.
+3. `[Deployment]`,
+4. `[General]`.
 
 Each of those categories include following subcategories : 
 1. `[Refactor]` - specifies changes done toward refactoring code, 
