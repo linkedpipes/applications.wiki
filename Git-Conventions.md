@@ -39,7 +39,11 @@ Each of those categories include following subcategories :
 3. `[Feature]` - specifies changes that introduce new feature, 
 4. `[Other]` - specifies everything else that is not covered by first 3 subcategories. 
 
-• Each of the subcategories can have an additional prefix `[Travis]`. In case you will want to trigger travis build for your specific commit include that prefix after a subcategory into your commit message to trigger a build. Otherwise, by default - Travis will be only called during pull requests on feature branches.
+• Each of the subcategories can have an additional prefix `[Travis]`. In case you will want to trigger travis build for your specific commit include that prefix after a subcategory into your commit message to trigger a build. Otherwise, by default - Travis will be only called during pull requests on feature branches. To be more specific those tags are described as follows: 
+1. `[Travis]` - start build and unit testing stages, 
+2. `[Travis-Integration]` - start integration tests stage, 
+3. `[Travis-Deploy]` - build and deploy latest code to `DockerHub`. 
+
 
 • Each commit message should start by specifying the main category to which this commit is related followed by any  subcategory that includes more detailed explanation of the commit. 
 
